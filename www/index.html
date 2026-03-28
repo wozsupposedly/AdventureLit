@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>AdventureLit</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Modular Literary Adventure</p>
+        <h1>AdventureLit</h1>
+        <p class="lede">
+          Explore branching placeholder adaptations of Poe with XML-driven scenes,
+          art, and choices that you can replace later for other works.
+        </p>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar">
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Library</h2>
+              <button id="reload-library" class="ghost-button" type="button">Reload XML</button>
+            </div>
+            <p class="panel-copy">
+              Choose a module. Each one is loaded from XML at runtime.
+            </p>
+            <div id="module-list" class="module-list"></div>
+          </section>
+
+          <section class="panel">
+            <h2>How It Works</h2>
+            <p class="panel-copy">
+              Story metadata, scene text, art paths, and branching links all live in XML.
+              The app reads a manifest, then resolves each module independently.
+            </p>
+            <p class="panel-copy subtle">
+              Edit the files in <code>www/content/</code> to reskin this into another author or era.
+            </p>
+          </section>
+        </aside>
+
+        <section class="stage">
+          <div id="story-frame" class="story-frame">
+            <div class="story-placeholder">
+              <p>Loading library...</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="module-card-template">
+      <button class="module-card" type="button">
+        <span class="module-card__meta"></span>
+        <strong class="module-card__title"></strong>
+        <span class="module-card__summary"></span>
+      </button>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

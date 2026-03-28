@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#20181a" />
+  <rect x="140" y="140" width="920" height="420" fill="#35252a" stroke="#8d6666" stroke-width="10" />
+  <circle cx="330" cy="350" r="82" fill="none" stroke="#d16d58" stroke-width="12" />
+  <circle cx="870" cy="350" r="82" fill="none" stroke="#d16d58" stroke-width="12" />
+  <rect x="500" y="280" width="200" height="120" fill="#5b4047" />
+  <text x="88" y="116" fill="#f4e8d0" font-size="56" font-family="Georgia, serif">The Sound Returns</text>
+</svg>

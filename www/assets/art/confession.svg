@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#160f11" />
+  <path d="M600 130 C520 210, 500 305, 600 390 C700 305, 680 210, 600 130 Z" fill="#d86a58" opacity="0.78" />
+  <path d="M520 390 L600 590 L680 390" fill="#d86a58" opacity="0.6" />
+  <text x="84" y="118" fill="#f4e8d0" font-size="60" font-family="Georgia, serif">The Cry</text>
+</svg>

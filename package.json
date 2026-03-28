@@ -1,0 +1,26 @@
+{
+  "name": "adventurelit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A modular Capacitor story explorer for literature-inspired branching adventures.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "copy": "npx cap copy",
+    "sync": "npx cap sync",
+    "open:ios": "npx cap open ios",
+    "open:android": "npx cap open android"
+  },
+  "keywords": [
+    "capacitor",
+    "interactive-fiction",
+    "literature",
+    "xml"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.3.0",
+    "@capacitor/cli": "^8.3.0",
+    "@capacitor/core": "^8.3.0",
+    "@capacitor/ios": "^8.3.0"
+  }
+}

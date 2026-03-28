@@ -1,0 +1,6 @@
+{
+  "appId": "com.adventurelit.app",
+  "appName": "AdventureLit",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

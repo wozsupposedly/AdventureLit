@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#111114" />
+  <circle cx="610" cy="315" r="110" fill="#e6b76f" opacity="0.82" />
+  <rect x="525" y="160" width="170" height="290" rx="20" fill="none" stroke="#c9995d" stroke-width="16" />
+  <line x1="610" y1="160" x2="610" y2="90" stroke="#c9995d" stroke-width="12" />
+  <text x="92" y="118" fill="#f4e8d0" font-size="60" font-family="Georgia, serif">The Eye Opens</text>
+</svg>

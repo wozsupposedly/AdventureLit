@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<story id="telltale-heart" title="The Tell-Tale Heart: Beneath the Floorboards" author="Edgar Allan Poe" start="watch" cover="assets/art/heartbeat-cover.svg">
+  <summary>A placeholder branching module based on Poe's story, focused on tension, concealment, and confession.</summary>
+
+  <scene id="watch" title="Watching the Old Man" art="assets/art/heartbeat-cover.svg">
+    <text>You tell yourself you are calm, methodical, and entirely sane. Night after night, you study the old man's room, waiting for the pale eye to open.</text>
+    <choice to="lantern">Crack the lantern and peer inside.</choice>
+    <choice to="hesitate">Lose your nerve and wait another night.</choice>
+  </scene>
+
+  <scene id="lantern" title="The Eye Opens" art="assets/art/lantern.svg">
+    <text>A single ray reaches the vulture eye. The room tightens around the sound of your own pulse, and every board beneath your feet seems ready to testify.</text>
+    <choice to="crime">Rush forward and finish the deed.</choice>
+    <choice to="hesitate">Retreat before the old man wakes fully.</choice>
+  </scene>
+
+  <scene id="hesitate" title="A Longer Suspense" art="assets/art/corridor.svg">
+    <text>You withdraw, but suspense does not loosen its grip. Delay sharpens obsession rather than softening it.</text>
+    <choice to="watch">Return on another midnight.</choice>
+    <choice to="confess">Confess before any crime is done.</choice>
+  </scene>
+
+  <scene id="crime" title="Beneath the Floorboards" art="assets/art/floorboards.svg">
+    <text>The room falls silent at last. You hide the evidence beneath the boards and prepare a face of perfect composure for the officers at the door.</text>
+    <choice to="inspectors">Invite the inspectors to sit.</choice>
+    <choice to="confess">Break under the pounding in your ears.</choice>
+  </scene>
+
+  <scene id="inspectors" title="The Sound Returns" art="assets/art/parlor.svg">
+    <text>The officers speak casually, but beneath their words you hear a low beating. It swells until furniture, floor, and smile all seem to shake with it.</text>
+    <choice to="confess">Tear up the boards and confess.</choice>
+    <choice to="endure">Keep smiling and endure the sound.</choice>
+  </scene>
+
+  <scene id="confess" title="The Cry" art="assets/art/confession.svg" ending="true">
+    <text>You can no longer distinguish the beating of guilt from the beating of any real heart. The words burst out before strategy can restrain them.</text>
+    <text>This branch ends in confession, but the XML structure is ready for alternate paths, artifacts, or consequences.</text>
+  </scene>
+
+  <scene id="endure" title="The Mask Holds" art="assets/art/mask.svg" ending="true">
+    <text>You keep your seat and your smile. Whether the sound is memory, madness, or some truth beneath the boards remains unresolved.</text>
+  </scene>
+</story>

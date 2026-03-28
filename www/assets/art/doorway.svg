@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#191311" />
+  <rect x="455" y="110" width="290" height="460" rx="8" fill="#4f3427" stroke="#a17751" stroke-width="8" />
+  <rect x="515" y="170" width="170" height="340" fill="#261a16" />
+  <circle cx="645" cy="345" r="10" fill="#d4b07d" />
+  <text x="96" y="110" fill="#f4e8d0" font-size="64" font-family="Georgia, serif">The Empty Hall</text>
+</svg>

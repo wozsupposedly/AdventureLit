@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library title="AdventureLit">
+  <module id="raven" title="The Raven: A Midnight Inquiry" author="Edgar Allan Poe" file="poe/the-raven.xml">
+    <summary>A branching placeholder adaptation that turns the poem into a chamber exploration.</summary>
+  </module>
+  <module id="telltale-heart" title="The Tell-Tale Heart: Beneath the Floorboards" author="Edgar Allan Poe" file="poe/the-tell-tale-heart.xml">
+    <summary>A modular suspense test where you decide how the narrator handles guilt, paranoia, and confession.</summary>
+  </module>
+</library>

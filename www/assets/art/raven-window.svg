@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#101215" />
+  <circle cx="920" cy="120" r="76" fill="#d6b176" />
+  <rect x="170" y="90" width="360" height="500" fill="#27333e" stroke="#9b7a54" stroke-width="10" />
+  <line x1="350" y1="90" x2="350" y2="590" stroke="#9b7a54" stroke-width="8" />
+  <line x1="170" y1="340" x2="530" y2="340" stroke="#9b7a54" stroke-width="8" />
+  <path d="M720 250 L795 220 L860 242 L892 308 L866 380 L778 396 L706 355 L688 292 Z" fill="#090909" />
+  <text x="92" y="120" fill="#f4e8d0" font-size="60" font-family="Georgia, serif">The Raven Arrives</text>
+</svg>

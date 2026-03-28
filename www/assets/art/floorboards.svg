@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#251714" />
+  <g stroke="#6a4737" stroke-width="6">
+    <line x1="120" y1="180" x2="1080" y2="180" />
+    <line x1="120" y1="260" x2="1080" y2="260" />
+    <line x1="120" y1="340" x2="1080" y2="340" />
+    <line x1="120" y1="420" x2="1080" y2="420" />
+    <line x1="120" y1="500" x2="1080" y2="500" />
+  </g>
+  <path d="M600 160 L610 520" stroke="#d56b58" stroke-width="10" opacity="0.7" />
+  <text x="88" y="118" fill="#f4e8d0" font-size="58" font-family="Georgia, serif">Beneath the Floorboards</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1714" />
+      <stop offset="100%" stop-color="#493126" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)" />
+  <circle cx="930" cy="120" r="72" fill="#d8ab62" opacity="0.88" />
+  <path d="M180 570 C310 410, 450 260, 670 250 C770 245, 860 270, 1040 390" fill="none" stroke="#e8d4a8" stroke-width="6" opacity="0.5" />
+  <path d="M605 255 L690 210 L755 235 L790 312 L748 380 L664 402 L596 360 L571 301 Z" fill="#0f0d0c" />
+  <path d="M672 245 L725 258 L703 290 Z" fill="#d8ab62" />
+  <text x="100" y="140" fill="#f4e8d0" font-size="74" font-family="Georgia, serif">The Raven</text>
+  <text x="100" y="210" fill="#d6b98f" font-size="28" font-family="Helvetica, Arial, sans-serif">Placeholder module art for AdventureLit</text>
+</svg>

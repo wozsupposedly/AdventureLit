@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#140f11" />
+  <path d="M90 430 L240 430 L320 320 L410 520 L490 380 L600 380 L690 255 L780 510 L860 430 L1110 430" fill="none" stroke="#d96b55" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="915" cy="165" r="88" fill="#533138" opacity="0.55" />
+  <text x="82" y="122" fill="#f4e8d0" font-size="60" font-family="Georgia, serif">Beneath the Floorboards</text>
+</svg>

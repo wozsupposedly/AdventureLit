@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<story id="raven" title="The Raven: A Midnight Inquiry" author="Edgar Allan Poe" start="study" cover="assets/art/raven-cover.svg">
+  <summary>A placeholder literary module inspired by Poe's poem, structured as a replayable branching story.</summary>
+
+  <scene id="study" title="The Chamber at Midnight" art="assets/art/raven-cover.svg">
+    <text>You sit among fading embers and half-read volumes, trying to outstare grief with scholarship. A tapping interrupts the room's careful stillness.</text>
+    <text>This placeholder branch establishes the engine: scene text, art path, and choices all live in XML.</text>
+    <choice to="door">Open the chamber door.</choice>
+    <choice to="window">Turn toward the shuttered window.</choice>
+    <choice to="memory">Ignore the sound and read about Lenore.</choice>
+  </scene>
+
+  <scene id="door" title="The Empty Hall" art="assets/art/doorway.svg">
+    <text>The hallway answers with draft and darkness. Nothing waits there except your own voice coming back thinner than before.</text>
+    <choice to="study">Retreat to the chamber.</choice>
+    <choice to="window">Follow the tapping to the window instead.</choice>
+  </scene>
+
+  <scene id="window" title="The Raven Arrives" art="assets/art/raven-window.svg">
+    <text>You throw wide the shutter and admit a raven with theatrical certainty. It perches above the chamber door as if the room had always belonged to it.</text>
+    <choice to="question">Question the bird.</choice>
+    <choice to="study">Step back and gather yourself.</choice>
+  </scene>
+
+  <scene id="memory" title="A Book of Loss" art="assets/art/library.svg">
+    <text>You try to bury the noise in antique scholarship, but every page folds back into memory. Lenore is in the margins, in the candle smoke, in the silence after each line.</text>
+    <choice to="window">Face the disturbance at the window.</choice>
+    <choice to="despair">Sink further into the thought of nevermore.</choice>
+  </scene>
+
+  <scene id="question" title="Nevermore" art="assets/art/raven-window.svg">
+    <text>You ask the raven whether solace survives mourning. It gives the same answer to prophecy, reason, hope, and fear: nevermore.</text>
+    <choice to="despair">Accept the omen.</choice>
+    <choice to="study">Reject the omen and begin again.</choice>
+  </scene>
+
+  <scene id="despair" title="Under the Raven's Shadow" art="assets/art/shadow.svg" ending="true">
+    <text>The chamber grows still around the bird's verdict. Whether the answer came from fate or from your own grief hardly matters now.</text>
+    <text>This is a temporary ending branch. Extend it by adding more scenes and choices to this XML file.</text>
+  </scene>
+</story>

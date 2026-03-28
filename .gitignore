@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.DS_Store
+ios/App/Pods/
+ios/App/App/public/
+android/app/build/
+android/.gradle/
+android/capacitor-cordova-android-plugins/

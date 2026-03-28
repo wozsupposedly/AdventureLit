@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#171214" />
+  <path d="M260 120 L520 580 L680 580 L940 120" fill="#291b20" stroke="#7e5d5a" stroke-width="10" />
+  <path d="M460 120 L560 580" stroke="#4a3334" stroke-width="6" />
+  <path d="M740 120 L640 580" stroke="#4a3334" stroke-width="6" />
+  <text x="90" y="118" fill="#f4e8d0" font-size="58" font-family="Georgia, serif">A Longer Suspense</text>
+</svg>
